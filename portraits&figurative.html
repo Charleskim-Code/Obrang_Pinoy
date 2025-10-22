@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="catgeoriesStye.css">
+  <link rel="stylesheet" href="navbarStyle.css">
+  <title>Abstract & Expressionism</title>
+</head>
+<body>
+     <nav>
+          <ul>
+            <li><a href = "index.html">Home</a></li>
+            <li><a href="explore.html" class="explore-btn">Explore Now</a></li>
+            <li><a href="aboutUs.html" class="aboutUs-btn">About Us</a></li>
+            <li>
+              <a href="acknowledgement.html" class="acknowledgment-btn"
+                >Acknowledgement</a
+              >
+            </li>
+            <li><a href="contactUs.html" class="contactUs">Contact Us</a></li>
+          </ul>
+        </nav>
+
+  <h2 style="text-align:center;">Portraits & Figurative</h2>
+
+  <div class="grid">
+
+    <div>
+      <div class="card" id="portrait1-card">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <img src="ophelia.webp" alt="Ophelia by Andrés Barrioquinto">
+          </div>
+          <div class="card-face card-back">
+            <div>
+              <div class="info-title">Ophelia — Andrés Barrioquinto (2022)</div>
+              <div class="info-body">
+                Description: This oil painting by Andrés Barrioquinto portrays Shakespeare’s Ophelia in a surreal, dreamlike forest filled with symbolic elements of beauty and mortality. Blending Baroque and Japanese influences, the artwork captures a haunting balance of melancholy and mysticism, reflecting the artist’s theme of life’s fragility and impermanence.
+              </div>
+              <button class="more-btn" onclick="toggleCard('portrait1')">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="more-btn" onclick="toggleCard('portrait1')">More Info</button>
+    </div>
+
+    <div>
+      <div class="card" id="portrait2-card">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <img src="nude.webp" alt="Nude Portrait by Vicente Silva Manansala">
+          </div>
+          <div class="card-face card-back">
+            <div>
+              <div class="info-title">Nude — Vicente Silva Manansala (1970)</div>
+              <div class="info-body">
+                Description: This intimate study of the human form showcases Manansala’s mastery of light, anatomy, and emotional restraint. The figure lies on its side, back turned, rendered with soft shading and anatomical precision. The minimal background and contemplative pose draw attention to the curvature and musculature, emphasizing quiet strength and vulnerability. Though known for his cubist works, this piece reveals Manansala’s versatility and sensitivity in portraying the Filipino body with dignity and grace.
+              </div>
+              <button class="more-btn" onclick="toggleCard('portrait2')">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="more-btn" onclick="toggleCard('portrait2')">More Info</button>
+    </div>
+
+    <div>
+      <div class="card" id="portrait3-card">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <img src="portrait.jpg" alt="Girl with a hat by April Gaye Sta. Maria">
+          </div>
+          <div class="card-face card-back">
+            <div>
+              <div class="info-title"> Girl with a hat — April Gaye Sta. Maria(2025)</div>
+              <div class="info-body">
+                Description: Muting dark tones with contrasting highlights emphasizes a somber, reflective mood. Expressive facial details and subtle use of symbolism like the bee evoke depth and introspection, creating a sense of melancholy.
+              <button class="more-btn" onclick="toggleCard('portrait3')">Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="more-btn" onclick="toggleCard('portrait3')">More Info</button>
+    </div>
+  </div>
+
+<div class="comment-section">
+    <label for="user-comment">Leave a comment</label>
+    <div class="comment-box">
+        <input id="user-comment" type="text" placeholder="Enter your comment here" />
+        <button id="submit-comment">Submit</button>
+    </div>
+    <div id="comment-display" aria-live="polite"></div>
+</div>
+
+<script>
+(function(){
+        const input = document.getElementById('user-comment');
+        const btn = document.getElementById('submit-comment');
+        const display = document.getElementById('comment-display');
+
+        function showComment() {
+                const text = input.value.trim();
+                display.innerText = text ? 'Your comment: ' + text : 'No comment entered.';
+        }
+
+        btn.addEventListener('click', showComment);
+        input.addEventListener('keydown', function(e){
+                if (e.key === 'Enter') showComment();
+        });
+})();
+
+    function toggleCard(id) {
+      const el = document.getElementById(id + '-card');
+      if (!el) return;
+      el.classList.toggle('flipped');
+    }
+  </script>
+</body>
+</html>

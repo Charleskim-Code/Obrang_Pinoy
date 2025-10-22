@@ -1,0 +1,49 @@
+
+nav ul{
+    list-style:none;
+    padding: 10px;
+    margin:0;
+    display:flex;
+    gap:.75rem;
+    justify-content:center;
+    flex-wrap:wrap;
+    width: 770px;
+    border-radius: 10px;
+    justify-self: center;
+    background-color: rgba(255, 255, 255, 0.564);
+    box-shadow: 10px 10px 30px rgba(15,23,36,0.12);
+
+}
+
+nav a{
+    display:inline-block;
+    padding:.5rem 1rem;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:600;
+    color:#0b1020;
+    background:transparent;
+    border:2px solid transparent;
+    transition:all .18s ease;
+}
+li {
+    margin: 5px 0;
+    font-size: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+}
+a:hover {
+    color: #ff6b35;
+}
+.explore-btn {
+    background-color: #ff6b35;
+    color: white;
+}
+.explore-btn:hover {
+    background-color: red;
+    color: white;
+    transform: scale(1.1);
+}

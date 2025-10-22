@@ -1,0 +1,26 @@
+body {
+    margin:0;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background: linear-gradient(180deg,#fffce8 0%, #ffffff 100%);
+    background-repeat: no-repeat;
+    background-image: url(image.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+nav a {
+    color: white;
+}
+#about {
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    margin-top: 10%;
+    background: linear-gradient(180deg,#f9f9f9 0%, #985fc1 100%);
+    padding: 50px;
+    width: 80%;
+    border-radius: 8px;
+    box-shadow: 10PX 10px 20pX black;
+}

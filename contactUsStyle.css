@@ -1,0 +1,49 @@
+body {
+    margin:0;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background: linear-gradient(180deg,#fffce8 0%, #ffffff 100%);
+    background-repeat: no-repeat;
+    background-image: url(image.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+nav a {
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 40px;
+    color: #ffffff;
+}
+
+.contact-section {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-self: center;
+    padding: 20px;
+    width: 80%;
+    border-radius: 8px;
+    justify-content: center;
+}
+
+.contact-card {
+    background: linear-gradient(180deg,#f9f9f9 0%, #985fc1 100%);
+    padding: 10px;
+    box-shadow: 10px 10px 20px black;
+    border-radius: 8px;
+}
+
+img {
+    object-fit: cover;
+}
+
+.contact-details {
+    margin: 10px 0;
+    color: white;
+}

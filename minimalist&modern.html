@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="catgeoriesStye.css">
+    <link rel="stylesheet" href="navbarStyle.css">
+    <title>Minimalist & Modern</title>
+</head>
+<body>
+
+  <nav>
+          <ul>
+            <li><a href = "index.html">Home</a></li>
+            <li><a href="explore.html" class="explore-btn">Explore Now</a></li>
+            <li><a href="aboutUs.html" class="aboutUs-btn">About Us</a></li>
+            <li>
+              <a href="acknowledgement.html" class="acknowledgment-btn"
+                >Acknowledgement</a
+              >
+            </li>
+            <li><a href="contactUs.html" class="contactUs">Contact Us</a></li>
+          </ul>
+        </nav>
+
+  <h2 style="text-align:center;">Minimalist & Modern</h2>
+
+  <div class="grid">
+
+    <div>
+      <div class="card" id="portrait1-card">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <img src="lust.webp" alt="Lust by Leo Valledor">
+          </div>
+          <div class="card-face card-back">
+            <div>
+              <div class="info-title">Lust — Leo Valledor(1975)</div>
+              <div class="info-body">
+                Description: Valledor’s "Lust" embodies minimalist and hard-edge abstraction, expressing emotion through color, form, and spatial tension instead of imagery. Using bold, saturated hues and geometric shapes, the work evokes desire and intensity in an abstract way, encouraging viewers to feel rather than interpret. The title acts as an emotional guide, shaping how the colors and rhythms are perceived.
+              </div>
+              <button class="more-btn" onclick="toggleCard('portrait1')">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="more-btn" onclick="toggleCard('portrait1')">More Info</button>
+    </div>
+
+    <div>
+      <div class="card" id="portrait2-card">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <img src="Study-Ascetic Series.webp" alt="Study-Ascetic Series by Mario Yrisarry">
+          </div>
+          <div class="card-face card-back">
+            <div>
+              <div class="info-title">Study-Ascetic Series —  Mario Yrisarry(1967)</div>
+              <div class="info-body">
+                Description: Yrisarry’s "Ascetic" reflects a minimalist and contemplative style, using a limited palette and precise geometry to evoke spiritual calm and discipline. The balanced composition and subtle tonal shifts create harmony between structure and transcendence. This work embodies Yrisarry’s pursuit of abstraction as a meditative practice, merging Filipino sensitivity with modernist precision.
+
+              </div>
+              <button class="more-btn" onclick="toggleCard('portrait2')">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="more-btn" onclick="toggleCard('portrait2')">More Info</button>
+    </div>
+
+    <div>
+      <div class="card" id="portrait3-card">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <img src="precincts.webp" alt="Precincts by Mario Yrisarry">
+          </div>
+          <div class="card-face card-back">
+            <div>
+              <div class="info-title">Precincts — Mario Yrisarry(2006)</div>
+              <div class="info-body">
+                Description: Yrisarry’s art focuses on structured, linear compositions created using spray guns and stencils. He experiments with sharp and blurred edges, depending on how the stencil is used, and introduces organic variations through small cuts and repeated patterns. By reusing stencils across different works, he establishes a subtle sense of connection and continuity among his diverse themes.
+              </div>
+              <button class="more-btn" onclick="toggleCard('portrait3')">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="more-btn" onclick="toggleCard('portrait3')">More Info</button>
+    </div>
+  </div>
+
+<div class="comment-section">
+    <label for="user-comment">Leave a comment</label>
+    <div class="comment-box">
+        <input id="user-comment" type="text" placeholder="Enter your comment here" />
+        <button id="submit-comment">Submit</button>
+    </div>
+    <div id="comment-display" aria-live="polite"></div>
+</div>
+
+<script>
+(function(){
+        const input = document.getElementById('user-comment');
+        const btn = document.getElementById('submit-comment');
+        const display = document.getElementById('comment-display');
+
+        function showComment() {
+                const text = input.value.trim();
+                display.innerText = text ? 'Your comment: ' + text : 'No comment entered.';
+        }
+
+        btn.addEventListener('click', showComment);
+        input.addEventListener('keydown', function(e){
+                if (e.key === 'Enter') showComment();
+        });
+})();
+
+    function toggleCard(id) {
+      const el = document.getElementById(id + '-card');
+      if (!el) return;
+      el.classList.toggle('flipped');
+    }
+  </script>
+</body>
+</html>

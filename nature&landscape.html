@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="catgeoriesStye.css">
+    <link rel="stylesheet" href="navbarStyle.css">
+    <title>Nature and Landscape</title>
+</head>
+<body>
+
+   <nav>
+          <ul>
+            <li><a href = "index.html">Home</a></li>
+            <li><a href="explore.html" class="explore-btn">Explore Now</a></li>
+            <li><a href="aboutUs.html" class="aboutUs-btn">About Us</a></li>
+            <li>
+              <a href="acknowledgement.html" class="acknowledgment-btn"
+                >Acknowledgement</a
+              >
+            </li>
+            <li><a href="contactUs.html" class="contactUs">Contact Us</a></li>
+          </ul>
+        </nav>
+
+  <h2 style="text-align:center;">Nature & Landscape</h2>
+
+  <div class="grid">
+
+    <div>
+      <div class="card" id="portrait1-card">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <img src="nature.webp" alt="Seaside by Cesar Buenaventura">
+          </div>
+          <div class="card-face card-back">
+            <div>
+              <div class="info-title">Seaside — Cesar Buenaventura(1964)</div>
+              <div class="info-body">
+                Description: This oil-on-canvas piece captures the idyllic charm of the Philippine coastline. With calm waters, lush foliage, and clear skies, Buenaventura evokes a sense of rural tranquility. His warm palette and gentle brushwork highlight the peaceful rhythm of seaside life, often featuring resting or hardworking locals. The painting reflects his signature style—provincial realism infused with emotional warmth—and his deep appreciation for the natural beauty of the Philippines.
+              </div>
+              <button class="more-btn" onclick="toggleCard('portrait1')">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="more-btn" onclick="toggleCard('portrait1')">More Info</button>
+    </div>
+
+    <div>
+      <div class="card" id="portrait2-card">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <img src="nature2.webp" alt="La Laguna Estigia by Felix Resurrecion Hidalgo">
+          </div>
+          <div class="card-face card-back">
+            <div>
+              <div class="info-title">La Laguna Estigia —  Felix Resurrecion Hidalgo(1887)</div>
+              <div class="info-body">
+                Description: This Greco-Roman–inspired painting, The River Styx, depicts the souls’ passage to the afterlife, drawing from Dante’s Inferno. Using muted tones and dramatic contrasts, Hidalgo captures themes of death and transition. A companion to La Barca de Aqueronte, it reflects a darker phase in his art and earned a silver medal at the 1887 Exposición General de las Islas Filipinas in Madrid, cementing his international acclaim.
+              </div>
+              <button class="more-btn" onclick="toggleCard('portrait2')">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="more-btn" onclick="toggleCard('portrait2')">More Info</button>
+    </div>
+
+    <div>
+      <div class="card" id="portrait3-card">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <img src="sabongero.png" alt="Sabongero by Cesar Buenaventura">
+          </div>
+          <div class="card-face card-back">
+            <div>
+              <div class="info-title">Sabongero — Cesar Buenaventura(1983)</div>
+              <div class="info-body">
+                Description: sabongero, depicts a traditional Filipino cockfighter amidst a vibrant, dynamic setting. Acuna employs bold colors and abstract forms to capture the intensity and cultural significance of the sport. The artwork reflects the energy and passion surrounding cockfighting in the Philippines, blending contemporary artistic techniques with traditional themes.  
+              </div>
+              <button class="more-btn" onclick="toggleCard('portrait3')">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="more-btn" onclick="toggleCard('portrait3')">More Info</button>
+    </div>
+  </div>
+
+<div class="comment-section">
+    <label for="user-comment">Leave a comment</label>
+    <div class="comment-box">
+        <input id="user-comment" type="text" placeholder="Enter your comment here" />
+        <button id="submit-comment">Submit</button>
+    </div>
+    <div id="comment-display" aria-live="polite"></div>
+</div>
+
+<script>
+(function(){
+        const input = document.getElementById('user-comment');
+        const btn = document.getElementById('submit-comment');
+        const display = document.getElementById('comment-display');
+
+        function showComment() {
+                const text = input.value.trim();
+                display.innerText = text ? 'Your comment: ' + text : 'No comment entered.';
+        }
+
+        btn.addEventListener('click', showComment);
+        input.addEventListener('keydown', function(e){
+                if (e.key === 'Enter') showComment();
+        });
+})();
+
+    function toggleCard(id) {
+      const el = document.getElementById(id + '-card');
+      if (!el) return;
+      el.classList.toggle('flipped');
+    }
+  </script>
+</body>
+</html>

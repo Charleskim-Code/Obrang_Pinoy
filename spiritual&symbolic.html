@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="catgeoriesStye.css">
+    <link rel="stylesheet" href="navbarStyle.css">
+    <title>Spiritual & Symbolic</title>
+</head>
+<body>
+
+  <nav>
+          <ul>
+            <li><a href = "index.html">Home</a></li>
+            <li><a href="explore.html" class="explore-btn">Explore Now</a></li>
+            <li><a href="aboutUs.html" class="aboutUs-btn">About Us</a></li>
+            <li>
+              <a href="acknowledgement.html" class="acknowledgment-btn"
+                >Acknowledgement</a
+              >
+            </li>
+            <li><a href="contactUs.html" class="contactUs">Contact Us</a></li>
+          </ul>
+        </nav>
+
+  <h2 style="text-align:center;">Spiritual & Symbolic</h2>
+
+  <div class="grid">
+
+    <div>
+      <div class="card" id="portrait1-card">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <img src="Spoliarium.webp" alt="Spoliarium by Juan Luna">
+          </div>
+          <div class="card-face card-back">
+            <div>
+              <div class="info-title">Spoliarium — Juan Luna(1884)</div>
+              <div class="info-body">
+                Description: Painted in Rome and awarded a gold medal at the Exposición Nacional de Bellas Artes, Spoliarium depicts dead gladiators being dragged from a Roman arena. But beneath its classical imagery lies a powerful allegory: Luna used the brutality of ancient Rome to mirror the oppression of Filipinos under Spanish colonialism.
+              </div>
+              <button class="more-btn" onclick="toggleCard('portrait1')">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="more-btn" onclick="toggleCard('portrait1')">More Info</button>
+    </div>
+
+    <div>
+      <div class="card" id="portrait2-card">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <img src="Las Virgenes Cristianas Expuestas al Populacho.webp" alt="Las Virgenes Cristianas Expuestas al Populacho by Felix Resurrecion Hidalgo">
+          </div>
+          <div class="card-face card-back">
+            <div>
+              <div class="info-title">Las Virgenes Cristianas Expuestas al Populacho — Felix Resurrecion Hidalgo(1884)</div>
+              <div class="info-body">
+                Description: Painted in oil on canvas, this historical masterpiece portrays two Christian maidens—enslaved and humiliated—being exposed to a jeering Roman crowd. The scene is set in ancient Rome, but its emotional and political resonance speaks directly to the Filipino experience under Spanish colonial rule.
+              </div>
+              <button class="more-btn" onclick="toggleCard('portrait2')">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="more-btn" onclick="toggleCard('portrait2')">More Info</button>
+    </div>
+
+    <div>
+      <div class="card" id="portrait3-card">
+        <div class="card-inner">
+          <div class="card-face card-front">
+            <img src="Espana y Filipinas'.jpg" alt="España y Filipinas by Juan Luna">
+          </div>
+          <div class="card-face card-back">
+            <div>
+              <div class="info-title">España y Filipinas — Juan Luna(1886)</div>
+              <div class="info-body">
+                Description: "España y Filipina" (1886) is an oil-on-wood painting by Filipino artist and revolutionary Juan Luna. The artwork allegorically portrays two women—Spain guiding the Philippines—symbolizing the colonial relationship between the two nations. Also known as "España Guiando a Filipinas", it is considered one of Luna’s most enduring legacies and serves as a centerpiece at the Luna Hall of the Lopez Memorial Museum.
+
+              </div>
+              <button class="more-btn" onclick="toggleCard('portrait3')">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="more-btn" onclick="toggleCard('portrait3')">More Info</button>
+    </div>
+  </div>
+
+<div class="comment-section">
+    <label for="user-comment">Leave a comment</label>
+    <div class="comment-box">
+        <input id="user-comment" type="text" placeholder="Enter your comment here" />
+        <button id="submit-comment">Submit</button>
+    </div>
+    <div id="comment-display" aria-live="polite"></div>
+</div>
+
+<script>
+(function(){
+        const input = document.getElementById('user-comment');
+        const btn = document.getElementById('submit-comment');
+        const display = document.getElementById('comment-display');
+
+        function showComment() {
+                const text = input.value.trim();
+                display.innerText = text ? 'Your comment: ' + text : 'No comment entered.';
+        }
+
+        btn.addEventListener('click', showComment);
+        input.addEventListener('keydown', function(e){
+                if (e.key === 'Enter') showComment();
+        });
+})();
+
+    function toggleCard(id) {
+      const el = document.getElementById(id + '-card');
+      if (!el) return;
+      el.classList.toggle('flipped');
+    }
+  </script>
+</body>
+</html>
+  
+</body>
+</html>
